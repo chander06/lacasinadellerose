@@ -1,0 +1,25 @@
+{
+  "name": "La Casina delle Rose",
+  "short_name": "Casina delle Rose",
+  "description": "Ristorante a Genzano di Roma — cucina romana e dei Castelli.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#1a1410",
+  "background_color": "#F4EFE6",
+  "lang": "it-IT",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
